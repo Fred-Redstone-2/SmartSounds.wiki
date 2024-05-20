@@ -1,4 +1,4 @@
-# **Bienvenue sur le Wiki SmartSounds!**
+**Bienvenue sur le Wiki SmartSounds!**
 
 # Installation
 Veuillez consulter la page d'installation [ici](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Installation).<br>
