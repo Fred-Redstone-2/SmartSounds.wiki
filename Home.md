@@ -1,7 +1,9 @@
-Bienvenue sur le Wiki SmartSounds!
+# **Bienvenue sur le Wiki SmartSounds!**
 
 # Installation
-Veuillez consulter la page d'installation [ici](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Installation).
+Veuillez consulter la page d'installation [ici](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Installation).<br>
+Pour l'installation Windows, cliquer [ici](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Installation#installation-windows).<br>
+L'installation sur d'autres systèmes d'exploitation n'est pas garantie de fonctionner. Veuillez vous référer aux instructions d'installation des ressources utilisées.
 
-# Fonctionnement du programme 📖 
+# 📖 Fonctionnement du programme
 Veuillez consulter la page de la documentation du programme [ici]().
