@@ -1,4 +1,10 @@
 # Installation Windows
+
+## Table des matières
+- [Téléchargement des ressources](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Installation/_edit#t%C3%A9l%C3%A9chargement-des-ressources)
+- [Installation des ressources](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Installation/_edit#installation-du-programme)
+- [Lancement du programme](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Installation/_edit#lancement-du-programme)
+
 ## Téléchargement des ressources
 1. Télécharger la plus récente version de LilyPond à partir du [site officiel](https://lilypond.org/download.fr.html) (cliquer sur le lien sous la section "Windows").
 2. Consulter la plus récente version du programme sur notre [page GitHub](https://github.com/Fred-Redstone-2/SmartSounds/releases).
