@@ -14,6 +14,7 @@
 5. Dans la section "Variables système", cliquer sur "Path" et cliquer "Modifier...".
 6. Cliquer sur "Nouveau", entrer endroit\désigné\lilypond-2.24.3\bin puis appuyer sur [Entrée].
 7. Répéter l'étape 6 avec endroit\désigné\SmartSounds\_internal\resources.
+8. Cliquer sur "OK", puis "OK", puis "Appliquer", puis "OK".
 
 ## Lancement du programme
 1. Aller dans le dossier d'extraction de SmartSounds et exécuter SmartSounds.exe.
