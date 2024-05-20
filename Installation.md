@@ -6,6 +6,7 @@
 4. Extraire les deux fichiers .zip à un endroit désigné dans votre PC. **ATTENTION** : Vous ne pourrez <ins>PAS</ins> déplacer ces dossiers par la suite!
 
 ## Installation du programme
+**ATTENTION** : Vous devez être administrateur ou posséder les informations d'administrateur pour pouvoir installer ce programme.
 1. Appuyer sur Win+R.
 2. Taper Sysdm.cpl puis appuyer sur [Entrée].
 3. Cliquer sur l'onglet "Paramètres système avancés".
@@ -15,5 +16,5 @@
 7. Répéter l'étape 6 avec endroit\désigné\SmartSounds\_internal\resources.
 
 ## Lancement du programme
-1. Aller dans le dossier d'extraction de SmartSounds et exécuter SmartSounds.exe!
+1. Aller dans le dossier d'extraction de SmartSounds et exécuter SmartSounds.exe.
 2. Cliquer sur "Plus d'informations" et "Exécuter quand même".
