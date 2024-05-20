@@ -3,7 +3,7 @@
 # 🎵 Génération de musique
 ## (À compléter)
 
-# Interface
+# 🪟 Interface
 ## Paramètres de la génération
 
 ## Exportation
