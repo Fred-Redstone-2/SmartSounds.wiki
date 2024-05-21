@@ -2,7 +2,7 @@
 
 # 🎵 Génération de musique
 ## (À compléter)
-##Description du projet
+## Description du projet
 ![Capture d’écran 2024-05-20 231542](https://github.com/Fred-Redstone-2/SmartSounds/assets/143536382/2d29e6a4-0cd1-4d24-95ea-028db01e530c)
 
 ![Description projet]
