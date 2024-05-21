@@ -3,7 +3,9 @@
 # 🎵 Génération de musique
 ## (À compléter)
 ##Description du projet
-![Description projet](https://1drv.ms/i/s!AoZb-q41ddhO2VkHlbIcDbUSiflP?e=dhWaap)
+![Capture d’écran 2024-05-20 231542](https://github.com/Fred-Redstone-2/SmartSounds/assets/143536382/2d29e6a4-0cd1-4d24-95ea-028db01e530c)
+
+![Description projet]
 D'autres information détaillées du projet: https://bdebqcca-my.sharepoint.com/:w:/r/personal/2236975_bdeb_qc_ca/Documents/Fichiers%20de%20conversation%20Microsoft%20Teams/Analyse%20-%20S%C3%A9quence%20Sonore.docx?d=w9d2b098a90194183898a2b801c525d6f&csf=1&web=1&e=TdkdbJ
 
 # 🪟 Interface
