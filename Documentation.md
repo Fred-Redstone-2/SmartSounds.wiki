@@ -10,7 +10,13 @@ D'autres information détaillées du projet: https://bdebqcca-my.sharepoint.com/
 
 # 🪟 Interface
 ## Paramètres de la génération
-
+les choix de tonalité
+les choix entre majeure et mineure(majeure par défaut) 
+les choix de nombre de mesures
+L'affichage de 
+possible d'écouter
+possible d'exporter la partition générée
+possible modifier la partition
 ## Exportation
 
 ## Affichage de la partition
