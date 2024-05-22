@@ -35,7 +35,7 @@ Celebrate Theory 10: Harmony & Counterpoint. Theory Syllabus, 2016 Edition :blue
 
 # 🪟 Interface
 
-## Paramètres de la génération
+## Paramètres de la génération ⚙️ 
 
 ### Choix de la tonalité
 - La liste des tonalités possible ne comprend que les tonalités qui existent.
@@ -50,17 +50,17 @@ Celebrate Theory 10: Harmony & Counterpoint. Theory Syllabus, 2016 Edition :blue
 - Obligatoire pour démarrer la génération.
 - Récupère le texte dans cette case pour en faire le titre de la Composition et des fichiers liés au programme (autant internes que générés par l’utilisateur).
 
-## Exportation 
+## Exportation ⏏️ 
 Cliquer sur la touche située en bas au milieu permet d'exporter et d'enregistrer une copie de la partition dans le format choisi, récupéré de la boîte de choix en dessous. <br>
 - Exportation PNG et PDF : Conversion de la composition en format utilisable par le module LilyPond, ajustement manuel de l'affichage et utilise LilyPond pour convertir le résultat dans le format désiré.
 - Exportation en MIDI : Utilise le module midi_file_out de mingus pour convertir la Composition en fichier MIDI.
 - Exportation en WAV : Utilise la conversion en MIDI, puis FluidSynth pour convertir le MIDI en WAV, puis supprime le MIDI.
 
-## Affichage de la partition
+## Affichage de la partition 📄 
 Affiche la partition à la droite de l'interface. <br>
 Utilise LilyPond pour générer un PNG de l'image (voir [ci-haut](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Documentation#exportation)), convertit cette image en une image affichable par tkinter avec le module ImageTk de PIL, puis affiche l'image à l'aide du module PhotoImage de tkinter. Supprime le fichier de l'image par la suite.
 
-## Lecture de la partition
+## Lecture de la partition ▶️ 
 Convertit la partition en MIDI (voir [ci-haut](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Documentation#exportation)), puis utilise le module mixer de pygame pour jouer le fichier MIDI en question. Supprime le fichier MIDI par la suite.
 
 ## Modification de la partition 📝 
