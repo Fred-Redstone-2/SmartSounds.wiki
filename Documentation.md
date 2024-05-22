@@ -27,7 +27,7 @@ https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/ 
 En utilisant la progression d'accords générée, le program choisit les notes en fonction de probabilités et du nombre de notes par mesure.<br>
 Le rythme généré est utilisé dans la classe Mélodie <br>
 
-## source d'inspiration :black_heart:
+## source d'inspiration 
 Celebrate Theory 9: Harmony. Theory Syllabus, 2016 Edition :blue_book:<br>
 Celebrate Theory 10: Harmony & Counterpoint. Theory Syllabus, 2016 Edition :blue_book:<br>
 ## Description du projet
