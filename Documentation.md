@@ -63,4 +63,27 @@ Utilise LilyPond pour générer un PNG de l'image (voir [ci-haut](https://github
 Convertit la partition en MIDI (voir [ci-haut](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Documentation#exportation)), puis utilise le module mixer de pygame pour jouer le fichier MIDI en question. Supprime le fichier MIDI par la suite.
 
 ## Modification de la partition
-C'est possible d'allonger, de diminuer, de déplacer les notes dans la portée 😃
+
+### Augmentation et diminution de note
+Augmente ou diminue la note d’un demi-ton.
+- Change la valeur de la note à la portée et mesure indiquée pour la note augmentée ou diminuée.
+- Dans le cas de double dièse, double bémol ou de demi-ton blanche à blanche, change la note pour la note sans altération.
+ - Avant le changement, vérifie si la limite du clavier (8 octaves) est atteinte
+
+### Note suivante ou précédente
+Passe à la note suivante ou précédente dans la mesure choisie. 
+- Si la limite de la mesure est dépassée après le changement, change de mesure.
+- Avertissement si l’on atteint le début ou la fin de la portée
+
+### Changement de portée
+Change la portée étant modifiée.
+- Si la portée change alors que des changements ne sont pas confirmés, les changements seront perdus.
+
+### Réinitialiser
+Réinitialise la partition complète à son état avant l’ouverture de l’interface de modification.
+- À partir de la partition préouverture de l’interface, remplace la partition en modification par cette première, en remplaçant les métadonnées de la partition en modification sans la lier avec la partition originale.
+
+### Confirmer
+Confirme les changements faits dans la portée actuelle.
+- Renvoie au programme la partition modifiée, mais ne se sauvegarde comme partition par défaut que lors de la fermeture de l’interface de modification.
+
