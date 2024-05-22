@@ -18,10 +18,11 @@ Même idée qu'une gamme majeure<br>
 ## Contrepoint de première espèce :notes:
 Le contrepoint de première espèce consiste à écrire une note contre chaque note de la mélodie principale ou cantus firmus <br>
 Le contrepoint qui sert à accompagner le cantus firmus suit approximativement les mêmes règles. <br>
-Une fois que ces deux voix sont bien structurées, corrige verticalement l'ensemble du contrepoint, où une note du cantus firmus est accompagnée d'une note du contrepoint. <br> <br>
-pour en savoir plus: :eyes:<br>
-https://globalmusictheory.com/the-rules-of-counterpoint-cantus-firmus-through-5th-species/ <br>
-https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/ <br>
+Une fois que ces deux voix sont bien structurées, corrige verticalement l'ensemble du contrepoint, où une note du cantus firmus est accompagnée d'une note du contrepoint. <br>
+
+Pour en savoir plus: 👀  <br>
+- [Global Music Theory](https://globalmusictheory.com/the-rules-of-counterpoint-cantus-firmus-through-5th-species/)
+- [Viva - Music Theory](https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/)
 
 ## Mélodie :notes:
 En utilisant la progression d'accords générée, le program choisit les notes en fonction de probabilités et du nombre de notes par mesure.<br>
@@ -62,28 +63,41 @@ Utilise LilyPond pour générer un PNG de l'image (voir [ci-haut](https://github
 ## Lecture de la partition
 Convertit la partition en MIDI (voir [ci-haut](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Documentation#exportation)), puis utilise le module mixer de pygame pour jouer le fichier MIDI en question. Supprime le fichier MIDI par la suite.
 
-## Modification de la partition
-
-### Augmentation et diminution de note
+## Modification de la partition 📝 
+À chaque modification, rafraîchit l’interface de modification avec les changements effectués.
+### Augmentation ⬆️ et diminution ⬇️ de note
 Augmente ou diminue la note d’un demi-ton.
 - Change la valeur de la note à la portée et mesure indiquée pour la note augmentée ou diminuée.
 - Dans le cas de double dièse, double bémol ou de demi-ton blanche à blanche, change la note pour la note sans altération.
  - Avant le changement, vérifie si la limite du clavier (8 octaves) est atteinte
 
-### Note suivante ou précédente
+### Allongement de note ⤴️ 
+Double la durée de la note sélectionnée.
+- L’allongement entraîne le raccourcissement de la ou des notes subséquentes dans la mesure.
+- Si l’allongement entraînerait le dépassement de la mesure, commence à absorber les notes précédant la note à allonger.
+- Cas particulier : Si plusieurs notes du même ton sont présentes dans la mesure, leur durée ne sera pas combinée au total, mais la modification essaiera de respecter le plus possible la durée originale et l’ordre de ces notes.
+- Compose une nouvelle mesure selon les notes originales et les nouvelles notes, puis remplace la mesure en modification par cette nouvelle mesure.
+
+### Rétrécissement de note ⤵️ 
+Réduit de moitié la durée de la note sélectionnée.
+- Place toutes les notes précédent la note à rétrécir dans la nouvelle mesure.
+- Rétrécit la note à rétrécir et la duplique, afin de garder une mesure complète.
+- Ajoute les notes après la note à rétrécir dans la nouvelle mesure.
+- Remplace la mesure en modification par la nouvelle mesure.
+
+### Note suivante ⏭️ ou précédente ⏮️
 Passe à la note suivante ou précédente dans la mesure choisie. 
 - Si la limite de la mesure est dépassée après le changement, change de mesure.
-- Avertissement si l’on atteint le début ou la fin de la portée
+- Avertissement si l’on atteint le début ou la fin de la portée.
 
-### Changement de portée
+### Changement de portée ↕️ 
 Change la portée étant modifiée.
 - Si la portée change alors que des changements ne sont pas confirmés, les changements seront perdus.
 
-### Réinitialiser
+### Réinitialiser ↩️ 
 Réinitialise la partition complète à son état avant l’ouverture de l’interface de modification.
 - À partir de la partition préouverture de l’interface, remplace la partition en modification par cette première, en remplaçant les métadonnées de la partition en modification sans la lier avec la partition originale.
 
-### Confirmer
+### Confirmer ✅ 
 Confirme les changements faits dans la portée actuelle.
 - Renvoie au programme la partition modifiée, mais ne se sauvegarde comme partition par défaut que lors de la fermeture de l’interface de modification.
-
