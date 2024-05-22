@@ -16,13 +16,15 @@ L'accord pivot est le sous-dominant. En ce qui concerne la modulation, elle comm
 La tonique de la tonalité principale est le sous-dominant dans la tonalité relative.<br>
 La modulation dans une gamme mineure se fait vers la sixte (nous utilisons la tonalité relative la plus dramatique :innocent:). <br>
 Même idée qu'une gamme majeure<br>
+<br>
+La vérification de la modulation sont la même que le contrepoint<br>
 
 ## Contrepoint de première espèce :notes:
 Le contrepoint de première espèce consiste à écrire une note contre chaque note de la mélodie principale ou cantus firmus <br>
 Le contrepoint qui sert à accompagner le cantus firmus suit approximativement les mêmes règles. <br>
 Une fois que ces deux voix sont bien structurées, corrige verticalement l'ensemble du contrepoint, où une note du cantus firmus est accompagnée d'une note du contrepoint. <br>
 
-Pour en savoir plus: 👀  <br>
+Pour en savoir plus sur les règles: 👀  <br>
 - [Global Music Theory](https://globalmusictheory.com/the-rules-of-counterpoint-cantus-firmus-through-5th-species/)
 - [Viva - Music Theory](https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/)
 
