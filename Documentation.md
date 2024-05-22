@@ -15,6 +15,8 @@ La tonique de la tonalité principale est le sous-dominant dans la tonalité rel
 La modulation dans une gamme mineure se fait vers la sixte (nous utilisons la tonalité relative la plus dramatique). <br>
 Même idée qu'une gamme majeure<br>
 
+## Contrepoint de première espèce
+Le contrepoint de première espèce consiste à écrire une note contre chaque note de la mélodie principale ou cantus firmus <br>
 ## Description du projet
 ![Capture d’écran 2024-05-20 231542](https://github.com/Fred-Redstone-2/SmartSounds/assets/143536382/2d29e6a4-0cd1-4d24-95ea-028db01e530c)
 
