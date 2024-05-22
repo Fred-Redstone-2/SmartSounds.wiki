@@ -19,7 +19,9 @@ Même idée qu'une gamme majeure<br>
 Le contrepoint de première espèce consiste à écrire une note contre chaque note de la mélodie principale ou cantus firmus <br>
 Le contrepoint qui sert à accompagner le cantus firmus suit approximativement les mêmes règles. <br>
 Une fois que ces deux voix sont bien structurées, corrige verticalement l'ensemble du contrepoint, où une note du cantus firmus est accompagnée d'une note du contrepoint. <br>
-
+pour en savoir plus: <br>
+https://globalmusictheory.com/the-rules-of-counterpoint-cantus-firmus-through-5th-species/ <br>
+https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/ <br>
 ## source d'inspiration 
 Celebrate Theory 9: Harmony <br>
 Celebrate Theory 10: Harmony & Counterpoint <br>
