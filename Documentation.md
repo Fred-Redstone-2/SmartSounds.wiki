@@ -8,6 +8,13 @@ Une progression d'accords commence généralement par la tonique, suit une séqu
 ## Rythme 
 Class Rythme génère des notes de différentes durées. Cette classe est utilisée pour créer une mélodie avec un simple accompagnement. <br>
 
+## Modulation 
+La modulation dans une gamme majeure se fait vers la dominante (nous utilisons la tonalité relative la plus courante). <br>
+L'accord pivot est le sous-dominant. En ce qui concerne la modulation, elle commence et se termine par des accords pivots afin de la rendre fluide. <br>
+La tonique de la tonalité principale est le sous-dominant dans la tonalité relative.<br>
+La modulation dans une gamme mineure se fait vers la sixte (nous utilisons la tonalité relative la plus dramatique). <br>
+Même idée qu'une gamme majeure<br>
+
 ## Description du projet
 ![Capture d’écran 2024-05-20 231542](https://github.com/Fred-Redstone-2/SmartSounds/assets/143536382/2d29e6a4-0cd1-4d24-95ea-028db01e530c)
 
