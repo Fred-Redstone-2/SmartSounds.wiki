@@ -6,7 +6,9 @@ chaque tonalité contient 7 accords basiques qui sont utilisés dans les progres
 Une progression d'accords commence généralement par la tonique, suit une séquence d'accords, et se termine souvent par une cadence parfaite. <br>
 
 ## Rythme 
-Class Rythme génère des notes de différentes durées. Cette classe est utilisée pour créer une mélodie avec un simple accompagnement. <br>
+Class Rythme génère des notes de différentes durées.<br>
+Les durées des notes possibles comprennent la ronde, qui dure quatre temps, la blanche, qui dure deux temps, la noire, qui dure un temps, et la croche, qui dure la moitié d'un temps.<br>
+Cette classe est utilisée pour créer une mélodie avec un simple accompagnement. <br>
 
 ## Modulation 
 La modulation dans une gamme majeure se fait vers la dominante (nous utilisons la tonalité relative la plus courante). <br>
