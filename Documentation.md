@@ -45,10 +45,14 @@ L'affichage de partition <br>
 possible d'écouter <br>
 possible d'exporter la partition générée <br>
 possible modifier la partition <br>
-## Exportation 
 
+## Exportation 
+Cliquer sur la touche située en bas au milieu permet d'exporter et d'enregistrer une copie de la partition.<br>
+Plusieurs formats sont disponibles. <br>
 ## Affichage de la partition
+La partition est affichée en portée musicale
 
 ## Lecture de la partition
 
 ## Modification de la partition
+C'est possible d'allonger, de diminuer, de déplacer les notes dans la portée :smiley:
