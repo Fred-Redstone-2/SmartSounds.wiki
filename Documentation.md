@@ -1,4 +1,4 @@
-**Cette page est dédiée à la description et du fonctionnement de chaque fonctionnalité de SmartSounds.**
+### **Cette page est dédiée à la description et du fonctionnement de chaque fonctionnalité de SmartSounds.**
 
 # 🎵 Génération de musique
 ## Accord et progression
@@ -30,27 +30,37 @@ Le rythme généré est utilisé dans la classe Mélodie <br>
 ## Source d'inspiration 
 Celebrate Theory 9: Harmony. Theory Syllabus, 2016 Edition :blue_book:<br>
 Celebrate Theory 10: Harmony & Counterpoint. Theory Syllabus, 2016 Edition :blue_book:<br>
-## Description du projet
-![Capture d’écran 2024-05-20 231542](https://github.com/Fred-Redstone-2/SmartSounds/assets/143536382/2d29e6a4-0cd1-4d24-95ea-028db01e530c)
 
 
 # 🪟 Interface
+
 ## Paramètres de la génération
-les choix de tonalité <br>
-les choix entre majeure et mineure(majeure par défaut) <br>
-les choix de nombre de mesures <br>
-L'affichage de partition <br>
-possible d'écouter <br>
-possible d'exporter la partition générée <br>
-possible modifier la partition <br>
+
+### Choix de la tonalité
+- La liste des tonalités possible ne comprend que les tonalités qui existent.
+- Certaines tonalités sont forcées à Majeur ou Mineur : Ré♭ Maj, Fa♯ Min, Do♯ Min, Sol♭ Maj.
+- À partir des paramètres sélectionnés, détermine la tonalité utilisée pour la génération.
+
+### Nombre de mesures
+- Le nombre de mesures maximum, soit 32, est le nombre maximal de mesures qui rentrent sur une seule page de partition. Cela évite que le code plante.
+- Convertit le nombre choisi en nombre utilisable par la génération.
+
+### Titre de la partition
+- Obligatoire pour démarrer la génération.
+- Récupère le texte dans cette case pour en faire le titre de la Composition et des fichiers liés au programme (autant internes que générés par l’utilisateur).
 
 ## Exportation 
-Cliquer sur la touche située en bas au milieu permet d'exporter et d'enregistrer une copie de la partition.<br>
-Plusieurs formats sont disponibles. <br>
+Cliquer sur la touche située en bas au milieu permet d'exporter et d'enregistrer une copie de la partition. <br>
+- Exportation PNG et PDF : Conversion de la composition en format utilisable par le module LilyPond, ajustement manuel de l'affichage et utilise LilyPond pour convertir le résultat dans le format désiré.
+- Exportation en MIDI : Utilise le module midi_file_out de mingus pour convertir la Composition en fichier MIDI.
+- Exportation en WAV : Utilise la conversion en MIDI, puis FluidSynth pour convertir le MIDI en WAV, puis supprime le MIDI.
+
 ## Affichage de la partition
-La partition est affichée en portée musicale
+Affiche la partition à la droite de l'interface. <br>
+Utilise LilyPond pour générer un PNG de l'image (voir [ci-haut](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Documentation#exportation)), convertit cette image en une image affichable par tkinter avec le module ImageTk de PIL, puis affiche l'image à l'aide du module PhotoImage de tkinter. Supprime le fichier de l'image par la suite.
 
 ## Lecture de la partition
+Convertit la partition en MIDI (voir [ci-haut](https://github.com/Fred-Redstone-2/SmartSounds/wiki/Documentation#exportation)), puis utilise le module mixer de pygame pour jouer le fichier MIDI en question. Supprime le fichier MIDI par la suite.
 
 ## Modification de la partition
-C'est possible d'allonger, de diminuer, de déplacer les notes dans la portée :smiley:
+C'est possible d'allonger, de diminuer, de déplacer les notes dans la portée 😃
