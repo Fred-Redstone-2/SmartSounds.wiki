@@ -19,8 +19,8 @@ Même idée qu'une gamme majeure<br>
 Le contrepoint de première espèce consiste à écrire une note contre chaque note de la mélodie principale ou cantus firmus <br>
 
 ## source d'inspiration 
-Celebrate Theory 9: Harmony
-Celebrate Theory 10: Harmony & Counterpoint
+Celebrate Theory 9: Harmony <br>
+Celebrate Theory 10: Harmony & Counterpoint <br>
 ## Description du projet
 ![Capture d’écran 2024-05-20 231542](https://github.com/Fred-Redstone-2/SmartSounds/assets/143536382/2d29e6a4-0cd1-4d24-95ea-028db01e530c)
 
