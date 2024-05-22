@@ -22,9 +22,14 @@ Une fois que ces deux voix sont bien structurées, corrige verticalement l'ensem
 pour en savoir plus: <br>
 https://globalmusictheory.com/the-rules-of-counterpoint-cantus-firmus-through-5th-species/ <br>
 https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/ <br>
+
+## Melodie
+En utilisant la progression d'accords générée, le program choisit les notes en fonction de probabilités et du nombre de notes par mesure.<br>
+Le rythme généré est utilisé dans la classe Mélodie <br>
+
 ## source d'inspiration 
-Celebrate Theory 9: Harmony <br>
-Celebrate Theory 10: Harmony & Counterpoint <br>
+Celebrate Theory 9: Harmony. Theory Syllabus, 2016 Edition<br>
+Celebrate Theory 10: Harmony & Counterpoint. Theory Syllabus, 2016 Edition<br>
 ## Description du projet
 ![Capture d’écran 2024-05-20 231542](https://github.com/Fred-Redstone-2/SmartSounds/assets/143536382/2d29e6a4-0cd1-4d24-95ea-028db01e530c)
 
