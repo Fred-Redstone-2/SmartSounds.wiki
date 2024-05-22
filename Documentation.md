@@ -50,7 +50,7 @@ Celebrate Theory 10: Harmony & Counterpoint. Theory Syllabus, 2016 Edition :blue
 - Récupère le texte dans cette case pour en faire le titre de la Composition et des fichiers liés au programme (autant internes que générés par l’utilisateur).
 
 ## Exportation 
-Cliquer sur la touche située en bas au milieu permet d'exporter et d'enregistrer une copie de la partition. <br>
+Cliquer sur la touche située en bas au milieu permet d'exporter et d'enregistrer une copie de la partition dans le format choisi, récupéré de la boîte de choix en dessous. <br>
 - Exportation PNG et PDF : Conversion de la composition en format utilisable par le module LilyPond, ajustement manuel de l'affichage et utilise LilyPond pour convertir le résultat dans le format désiré.
 - Exportation en MIDI : Utilise le module midi_file_out de mingus pour convertir la Composition en fichier MIDI.
 - Exportation en WAV : Utilise la conversion en MIDI, puis FluidSynth pour convertir le MIDI en WAV, puis supprime le MIDI.
