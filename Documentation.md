@@ -12,18 +12,18 @@ Class Rythme génère des notes de différentes durées. Cette classe est utilis
 La modulation dans une gamme majeure se fait vers la dominante (nous utilisons la tonalité relative la plus courante). <br>
 L'accord pivot est le sous-dominant. En ce qui concerne la modulation, elle commence et se termine par des accords pivots afin de la rendre fluide. <br>
 La tonique de la tonalité principale est le sous-dominant dans la tonalité relative.<br>
-La modulation dans une gamme mineure se fait vers la sixte (nous utilisons la tonalité relative la plus dramatique). <br>
+La modulation dans une gamme mineure se fait vers la sixte (nous utilisons la tonalité relative la plus dramatique :innocent:). <br>
 Même idée qu'une gamme majeure<br>
 
-## Contrepoint de première espèce
+## Contrepoint de première espèce :notes:
 Le contrepoint de première espèce consiste à écrire une note contre chaque note de la mélodie principale ou cantus firmus <br>
 Le contrepoint qui sert à accompagner le cantus firmus suit approximativement les mêmes règles. <br>
 Une fois que ces deux voix sont bien structurées, corrige verticalement l'ensemble du contrepoint, où une note du cantus firmus est accompagnée d'une note du contrepoint. <br> <br>
-pour en savoir plus: <br>
+pour en savoir plus: :eyes:<br>
 https://globalmusictheory.com/the-rules-of-counterpoint-cantus-firmus-through-5th-species/ <br>
 https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/ <br>
 
-## Melodie
+## Melodie :notes:
 En utilisant la progression d'accords générée, le program choisit les notes en fonction de probabilités et du nombre de notes par mesure.<br>
 Le rythme généré est utilisé dans la classe Mélodie <br>
 
